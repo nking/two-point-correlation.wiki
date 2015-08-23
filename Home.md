@@ -1,1 +1,1 @@
-Welcome to the two-point-correlation wiki!
+[main wiki page](http://nking.github.io/two-point-correlation/)
