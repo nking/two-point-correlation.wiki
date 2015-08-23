@@ -179,16 +179,16 @@ afterwards by using memoization w/ Fibonacci Heaps in the findVoids stage to lim
 Empirically derived runtimes follow.
 
 >       N          findVoids        findGroups     Sys load  Total RT
->     points      RT      mem       RT      mem    at start                                                                                   
+>     points      RT      mem       RT      mem    at start                                        
 >               in sec   in MB     in sec  in MB              in sec
 >
->        99      0       0.2        0      0.2      0.7        0     
->                                                                                 
->      1089      1       20         0      20       0.7        1     
->                                                                                 
->      10605     4                  1                          5     
->                                                                                 
->     101400    29       14        226     21       1          255     
+>        99      0       0.2        0      0.2      0.7        0
+>                  
+>      1089      1       20         0      20       0.7        1
+>
+>      10605     4                  1                          5
+>
+>     101400    29       14        226     21       1          255
 >
 
 *Note that for the datasets with number of points > 15000, the void density is determined through partial sampling rather than complete sampling, so there may be a need occasionally to  override the automatic decision for sampling in the code.  Methods are provided to override defaults.*
