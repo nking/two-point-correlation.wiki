@@ -179,8 +179,8 @@ afterwards by using memoization w/ Fibonacci Heaps in the findVoids stage to lim
 Empirically derived runtimes follow.
 
 >       N          findVoids        findGroups     Sys load  Total RT
->    points      RT      mem       RT      mem     at start                                                                                   
->              in sec   in MB     in sec  in MB               in sec
+>     points      RT      mem       RT      mem    at start                                                                                   
+>               in sec   in MB     in sec  in MB              in sec
 >
 >        99      0       0.2        0      0.2      0.7        0     
 >                                                                                 
